@@ -11,6 +11,13 @@ MC_Abilityでは**SpigotとPaperMCのみ**対応を確認しています。
 ## 難易度
 MC_Abilityは、以下の難易度をGUIから選べます。
 
+**ハード**
+<details>
+<summary>詳細</summary>
+マイクラ上級者にオススメの難易度です。
+MC_Abilityで追加された敵Mobが強化されており、装備が整っていない状態で突撃するのはやめたほうがいいでしょう。
+</details>
+
 **ルナティック**
 <details>
 <summary>詳細</summary>
