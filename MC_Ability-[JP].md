@@ -1,7 +1,6 @@
 Welcome to the MC_Ability wiki!
 
 Table of contents
-# JP
 ## MC_Abilityとは?
 MC_Abilityではツルハシなどの道具を使いながらレベルが上がる**ツールスキル**と、このプラグインで追加されたMOBからドロップする「スキル本」でのみ習得できる**魔法スキル**の2種類があります。
 
