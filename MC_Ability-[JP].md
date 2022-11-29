@@ -23,6 +23,12 @@ MC_Abilityは、以下の難易度をGUIから選べます。
 MC_Abilityで追加された敵Mobが強化されており、装備が整っていない状態で突撃するのはやめたほうがいいでしょう。
 </details>
 
+**ヘル**
+<details>
+<summary>詳細</summary>
+
+</details>
+
 **ルナティック**
 <details>
 <summary>詳細</summary>
