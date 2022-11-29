@@ -10,6 +10,12 @@ MC_Abilityでは**SpigotとPaperMCのみ**対応を確認しています。
 ## 難易度
 MC_Abilityは、以下の難易度をGUIから選べます。
 
+**ノーマル**
+<details>
+<summary>詳細</summary>
+
+</details>
+
 **ハード**
 <details>
 <summary>詳細</summary>
@@ -30,12 +36,6 @@ MC_Abilityで追加された敵Mobが強化されており、装備が整って�
 ルナティックの進捗を全てクリアした者のみが開放できます。
 隠し難易度で、解禁条件はルナティック進捗全クリア→難易度選択GUIで選択です。
 ルナティック時の制限に加え、アタック系スキルが全て無効化されます。
-</details>
-
-**ナイトメア**
-<details>
-<summary>詳細</summary>
-イージスバリア・ルナも無効化されます。
 </details>
 
 ## 対応データベース
