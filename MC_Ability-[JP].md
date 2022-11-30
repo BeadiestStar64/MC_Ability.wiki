@@ -10,6 +10,12 @@ MC_Abilityでは**SpigotとPaperMCのみ**対応を確認しています。
 ## 難易度
 MC_Abilityは、以下の難易度をGUIから選べます。
 
+**イージー**
+<details>
+<summary>詳細</summary>
+
+</details>
+
 **ノーマル**
 <details>
 <summary>詳細</summary>
